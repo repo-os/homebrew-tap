@@ -1,8 +1,8 @@
 class Repoos < Formula
   desc "Repo-native task tracking for AI-assisted engineering"
   homepage "https://repoos.org"
-  url "https://registry.npmjs.org/@repo-os/repoos/-/repoos-0.5.102.tgz"
-  sha256 "b64ba93156dbf6f824576d63bfe4e9607d37045e97741c1d50a4bd42301ee77d"
+  url "https://registry.npmjs.org/@repo-os/repoos/-/repoos-0.5.103.tgz"
+  sha256 "fb499f023da028007ca1fa18f21258f8821efde2a2c56e986061668cc6230931"
   license "FSL-1.1-MIT"
 
   depends_on "node"
